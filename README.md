@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Vaibhav Singh 👋</h1>
 <p align="center">
   <b>ML engineer · speech & language AI for Indian languages · computer vision · LLM fine-tuning & RAG</b><br/>
-  Uttar Pradesh, India
+  Delhi/Bengaluru, India
 </p>
 
 <p align="center">
