@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://vvishus.netlify.app/resume/resume_vaibhav_singh_SUMI.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat-square&logo=readthedocs&logoColor=white"/></a>
   <a href="https://vvishus.github.io"><img src="https://img.shields.io/badge/Portfolio-vvishus.github.io-111?style=flat-square&logo=githubpages&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/vaibhav-singh-bb6490207"><img src="https://img.shields.io/badge/LinkedIn-Vaibhav%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:vvishus1717@gmail.com"><img src="https://img.shields.io/badge/Email-vvishus1717%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
