@@ -20,6 +20,7 @@ I build models and the pipelines around them, from data preparation through trai
 
 | Project | What it is | Result / stack |
 |---|---|---|
+| [**Momentum**](https://github.com/VVISHUS/Momentum) | Native macOS app that turns meeting notes, transcripts and whiteboard photos into tasks. A Gemini agent assigns owners and tracks who is blocked on whom, and you approve every change | Swift / SwiftUI · Gemini agent |
 | [**ORIGIN_Prompted_Segmentation**](https://github.com/VVISHUS/ORIGIN_Prompted_Segmentation) | Fine-tuned CLIPSeg that segments *cracks* and *taping areas* in drywall photos from a text prompt | **mIoU 0.612** (zero-shot: 0.244) · PyTorch |
 | [**AI_4_bharat_MT_FT**](https://github.com/VVISHUS/AI_4_bharat_MT_FT) | LoRA fine-tuning of IndicTrans2 (200M) for English → Marathi on Samanantar | Evaluated on FLORES-200 · PEFT, HF |
 | [**Smart_Data_Sol_RAG**](https://github.com/VVISHUS/Smart_Data_Sol_RAG) | RAG over Apple's 10-Q: text, tables *and* figures, with page citations | **19/20** on a fixed eval set · Gemini, Streamlit |
@@ -52,6 +53,7 @@ I build models and the pipelines around them, from data preparation through trai
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Weights & Biases](https://img.shields.io/badge/W%26B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
 
